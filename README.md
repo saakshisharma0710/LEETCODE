@@ -31,6 +31,7 @@
 | [0485-max-consecutive-ones](https://github.com/saakshisharma0710/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/saakshisharma0710/LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/saakshisharma0710/LEETCODE/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/saakshisharma0710/LEETCODE/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/saakshisharma0710/LEETCODE/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/saakshisharma0710/LEETCODE/tree/master/0907-sum-of-subarray-minimums) |
 | [0977-squares-of-a-sorted-array](https://github.com/saakshisharma0710/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -62,6 +63,7 @@
 | [0042-trapping-rain-water](https://github.com/saakshisharma0710/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/saakshisharma0710/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/saakshisharma0710/LEETCODE/tree/master/0316-remove-duplicate-letters) |
+| [0735-asteroid-collision](https://github.com/saakshisharma0710/LEETCODE/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/saakshisharma0710/LEETCODE/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/saakshisharma0710/LEETCODE/tree/master/0907-sum-of-subarray-minimums) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saakshisharma0710/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -301,6 +303,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/saakshisharma0710/LEETCODE/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saakshisharma0710/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/saakshisharma0710/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Quicksort
