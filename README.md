@@ -148,6 +148,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/saakshisharma0710/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/saakshisharma0710/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saakshisharma0710/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saakshisharma0710/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -224,6 +225,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saakshisharma0710/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/saakshisharma0710/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/saakshisharma0710/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saakshisharma0710/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
 | ------- |
